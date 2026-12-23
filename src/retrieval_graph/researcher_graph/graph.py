@@ -4,12 +4,13 @@ This module defines the core structure and functionality of the researcher graph
 which is responsible for generating search queries and retrieving relevant documents.
 """
 
-from typing import TypedDict, cast
+from typing import cast
 
 from langchain_core.documents import Document
 from langchain_core.runnables import RunnableConfig
 from langgraph.graph import END, START, StateGraph
 from langgraph.types import Send
+from typing_extensions import TypedDict
 
 from retrieval_graph.configuration import AgentConfiguration
 from retrieval_graph.researcher_graph.state import QueryState, ResearcherState

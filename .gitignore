@@ -124,6 +124,7 @@ celerybeat.pid
 # Environments
 .env
 .venv
+.venv*
 env/
 venv/
 ENV/
@@ -162,3 +163,13 @@ cython_debug/
 #.idea/
 .DS_Store
 uv.lock
+
+# LangGraph 本地运行时状态
+.langgraph_api/
+langgraph.db
+*.sqlite
+*.sqlite3
+
+# others
+manual.txt
+artifacts/
